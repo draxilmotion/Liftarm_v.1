@@ -44,6 +44,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -67,6 +68,7 @@ import com.draxilmotion.liftarm.ui.theme.LiftShapes
 import com.draxilmotion.liftarm.ui.theme.LiftTheme
 
 private const val GITHUB_URL = "https://github.com/draxilmotion/Liftarm_v.1"
+private const val WEBSITE_URL = "https://draxilmotion.github.io/Liftarm_v.1/"
 private const val GUIDE_FULL_URL = "$GITHUB_URL#readme"
 
 private const val DONATE_URL = ""
@@ -243,6 +245,7 @@ fun RateAppScreen(onBack: () -> Unit) {
 fun LiftAboutScreen(onBack: () -> Unit, onOpenDoc: (String) -> Unit) {
     val c = LiftTheme.colors
     val openOrSoon = rememberOpenOrSoon()
+    val website = if (LocalConfiguration.current.locales[0].language == "ru") "${WEBSITE_URL}index-ru.html" else WEBSITE_URL
     SettingsPage(stringResource(R.string.settings_about), onBack) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             LiftarmLogo(size = 64.dp)
@@ -274,6 +277,8 @@ fun LiftAboutScreen(onBack: () -> Unit, onOpenDoc: (String) -> Unit) {
             PillButton(stringResource(R.string.about_licence), { openOrSoon(LICENCE_URL) }, icon = LiftIcons.Code, style = PillStyle.Secondary, modifier = Modifier.weight(1f))
         }
         ListGroup {
+            ListRow(stringResource(R.string.about_website), subtitle = stringResource(R.string.about_website_sub), icon = LiftIcons.Globe, onClick = { openOrSoon(website) })
+            ListDivider()
             ListRow("GitHub", subtitle = stringResource(R.string.about_github_sub), icon = LiftIcons.Code, onClick = { openOrSoon(GITHUB_URL) })
             ListDivider()
             ListRow(stringResource(R.string.about_terms), icon = LiftIcons.Doc, onClick = { onOpenDoc(DOC_TERMS) })
