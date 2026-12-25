@@ -30,7 +30,7 @@ android {
         applicationId = "com.draxilmotion.liftarm"
         minSdk = 24
         targetSdk = 37
-        val appVersionName = "26.12.38-alpha"
+        val appVersionName = "26.12.40-alpha"
         versionName = appVersionName
         versionCode = appVersionCode(appVersionName)
 

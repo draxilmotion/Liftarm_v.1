@@ -66,7 +66,8 @@ import com.draxilmotion.liftarm.ui.design.SectionLabel
 import com.draxilmotion.liftarm.ui.theme.LiftShapes
 import com.draxilmotion.liftarm.ui.theme.LiftTheme
 
-private const val GUIDE_FULL_URL = ""
+private const val GITHUB_URL = "https://github.com/draxilmotion/Liftarm_v.1"
+private const val GUIDE_FULL_URL = "$GITHUB_URL#readme"
 
 private const val DONATE_URL = ""
 private const val LICENCE_URL = "https://www.gnu.org/licenses/gpl-3.0.html"
@@ -273,6 +274,8 @@ fun LiftAboutScreen(onBack: () -> Unit, onOpenDoc: (String) -> Unit) {
             PillButton(stringResource(R.string.about_licence), { openOrSoon(LICENCE_URL) }, icon = LiftIcons.Code, style = PillStyle.Secondary, modifier = Modifier.weight(1f))
         }
         ListGroup {
+            ListRow("GitHub", subtitle = stringResource(R.string.about_github_sub), icon = LiftIcons.Code, onClick = { openOrSoon(GITHUB_URL) })
+            ListDivider()
             ListRow(stringResource(R.string.about_terms), icon = LiftIcons.Doc, onClick = { onOpenDoc(DOC_TERMS) })
             ListDivider()
             ListRow(stringResource(R.string.about_privacy), icon = LiftIcons.Shield, onClick = { onOpenDoc(DOC_PRIVACY) })

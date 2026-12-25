@@ -1,6 +1,0 @@
-- [x] Update `PortConfig` in `MocInternalViewModel.kt`
-- [x] Add `applyPfServoMath` and `togglePortPfServo` to `MocInternalViewModel.kt`
-- [x] Update `processWidgetInput` and `updateRailSlot` in `MocInternalViewModel.kt`
-- [x] Implement `PortSettingsDialog` in `MocInternalScreen.kt`
-- [x] Update `LogicRailRow` in `MocInternalScreen.kt` with long-press interaction
-- [x] Verify PF Servo discrete stepping and UI persistence
