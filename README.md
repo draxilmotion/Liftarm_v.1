@@ -2,7 +2,7 @@
 
 Tools for LEGO® Technic builders, on Android.
 
-**[Website](https://draxilmotion.github.io/Liftarm_v.1/)** · **[Download](https://github.com/draxilmotion/Liftarm_v.1/releases)** · **[Privacy policy](https://draxilmotion.github.io/Liftarm_v.1/privacy.html)**
+**[Website](https://draxilmotion.github.io/Liftarm_v.1/)** · **[Download APK](https://github.com/draxilmotion/Liftarm_v.1/releases/latest/download/Liftarm.apk)** · **[Privacy policy](https://draxilmotion.github.io/Liftarm_v.1/privacy.html)**
 
 - **Collection.** Your sets and parts, with import and export.
 - **Engineering tools.** Gears, motors and electrics, wheels, pneumatics, angles, colors.
@@ -27,7 +27,7 @@ Liftarm is an unofficial fan project. It is not affiliated with or endorsed by t
 
 Инструменты для строителей LEGO® Technic на Android.
 
-**[Сайт](https://draxilmotion.github.io/Liftarm_v.1/index-ru.html)** · **[Скачать](https://github.com/draxilmotion/Liftarm_v.1/releases)** · **[Политика конфиденциальности](https://draxilmotion.github.io/Liftarm_v.1/privacy-ru.html)**
+**[Сайт](https://draxilmotion.github.io/Liftarm_v.1/index-ru.html)** · **[Скачать APK](https://github.com/draxilmotion/Liftarm_v.1/releases/latest/download/Liftarm.apk)** · **[Политика конфиденциальности](https://draxilmotion.github.io/Liftarm_v.1/privacy-ru.html)**
 
 - **Коллекция.** Твои наборы и детали, с импортом и экспортом.
 - **Инженерные инструменты.** Шестерни, моторы и электрика, колёса, пневматика, углы, цвета.
