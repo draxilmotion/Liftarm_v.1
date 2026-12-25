@@ -1,0 +1,22 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+10928,6012451,10928.dat,"Technic, Gear 8 Tooth with Dual Face ",85,72,Dark Bluish Gray,Solid Colors,1,0.22
+18946,6100930,18946.dat,"Technic, Gear 16 Tooth with Clutch on Both Sides ",5,4,Red,Solid Colors,4,0.84
+18947,6100931,18947.dat,Technic Driving Ring 3L,85,72,Dark Bluish Gray,Solid Colors,2,1.97
+18948,6276052,18948.dat,"Technic, Driving Ring Connector 3L ",1,15,White,Solid Colors,2,0.78
+26287,6273211,26287.dat,"Technic, Axle Connector 3L ",5,4,Red,Solid Colors,2,0.7
+32269,6346517,32269.dat,"Technic, Gear 20 Tooth Double Bevel ",2,19,Tan,Solid Colors,1,1.4
+32270,4177431,32270.dat,"Technic, Gear 12 Tooth Double Bevel ",11,0,Black,Solid Colors,1,0.58
+3648,6133119,3648b.dat,"Technic, Gear 24 Tooth with 1 Axle Hole ",85,72,Dark Bluish Gray,Solid Colors,1,1.231
+3713,6275844,3713.dat,Technic Bush,86,71,Light Bluish Gray,Solid Colors,2,0.14
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,2,0.43
+6538c,6548959,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",39,3,Dark Turquoise,Solid Colors,1,
+6538c,6544409,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",220,353,Coral,Solid Colors,1,
+63869,6331441,63869.dat,"Technic, Axle and Pin Connector Perpendicular Triple ",86,71,Light Bluish Gray,Solid Colors,2,1.05
+65249,6289797,65249.dat,"Technic, Axle  2L with Pin without Friction Ridges ",1,15,White,Solid Colors,2,
+6536,6261375,6536.dat,"Technic, Axle and Pin Connector Perpendicular ",86,71,Light Bluish Gray,Solid Colors,4,0.39
+94925,4640536,94925.dat,"Technic, Gear 16 Tooth - Axle Hole with Closed Sides ",86,71,Light Bluish Gray,Solid Colors,2,0.7
+99008,4666999,99008.dat,"Technic, Axle  4L with Center Stop ",2,19,Tan,Solid Colors,6,0.65
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+36,23.791 +a
+,,,,,,,,

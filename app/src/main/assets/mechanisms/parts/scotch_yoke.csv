@@ -1,0 +1,20 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+11478,6371968,11478.dat,"Technic, Liftarm Thin 1 x 5 - Axle Holes ",3,14,Yellow,Solid Colors,5,
+32013,6332584,32013.dat,"Technic, Axle and Pin Connector Angled #1 ",4,25,Orange,Solid Colors,2,0.46
+32039,6331716,32039.dat,"Technic, Axle Connector with Axle Hole ",11,0,Black,Solid Colors,1,0.3
+32062,4142865,32062.dat,"Technic, Axle  2L Notched ",5,4,Red,Solid Colors,4,0.26
+32073,4211639,32073.dat,"Technic, Axle  5L ",86,71,Light Bluish Gray,Solid Colors,1,0.66
+4265c,6271165,32123a.dat,Technic Bush 1/2 Smooth,86,71,Light Bluish Gray,Solid Colors,2,0.1
+32524,4495927,32524.dat,"Technic, Liftarm Thick 1 x 7 ",1,15,White,Solid Colors,1,1.74
+3749,4666579,3749.dat,"Technic, Axle  1L with Pin without Friction Ridges ",2,19,Tan,Solid Colors,1,0.22
+4185,6323668,4185.dat,Technic Wedge Belt Wheel (Pulley),11,0,Black,Solid Colors,2,0.97
+43093,4206482,43093.dat,"Technic, Axle  1L with Pin with Friction Ridges ",7,1,Blue,Solid Colors,2,
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,1,0.19
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,1,0.43
+6538c,6548959,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",39,3,Dark Turquoise,Solid Colors,1,
+62462,6173126,62462.dat,"Technic, Pin Connector Round 2L with Slot (Pin Joiner Round) ",5,4,Red,Solid Colors,1,0.42
+6632,6344174,6632.dat,"Technic, Liftarm Thin 1 x 3 - Axle Holes ",3,14,Yellow,Solid Colors,2,0.45
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+27,8.959999 +a
+,,,,,,,,

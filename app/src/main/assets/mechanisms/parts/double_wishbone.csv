@@ -1,0 +1,27 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+11950,6169984,11950.dat,"Technic, Steering, Wheel Hub Holder with 2 Pin Holes ",86,71,Light Bluish Gray,Solid Colors,2,1.75
+15100,6282144,15100.dat,"Technic, Pin with Friction Ridges and Pin Hole ",85,72,Dark Bluish Gray,Solid Colors,4,0.4
+2405,6408171,2405.dat,"Technic, Steering CV Joint Axle 5L ",86,71,Light Bluish Gray,Solid Colors,2,
+32054,6347790,32054.dat,"Technic, Pin 3L with Friction Ridges and Stop Bush ",4,25,Orange,Solid Colors,4,0.33
+32073,4211639,32073.dat,"Technic, Axle  5L ",86,71,Light Bluish Gray,Solid Colors,4,0.66
+32140,6271827,32140.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 2 x 4 ",5,4,Red,Solid Colors,4,1.43
+32269,6346517,32269.dat,"Technic, Gear 20 Tooth Double Bevel ",2,19,Tan,Solid Colors,1,1.4
+32316,4211651,32316.dat,"Technic, Liftarm Thick 1 x 5 ",86,71,Light Bluish Gray,Solid Colors,8,1.21
+32524,4495933,32524.dat,"Technic, Liftarm Thick 1 x 7 ",5,4,Red,Solid Colors,1,1.74
+32524,6097392,32524.dat,"Technic, Liftarm Thick 1 x 7 ",36,10,Bright Green,Solid Colors,4,1.74
+32556,6321305,32556b.dat,"Technic, Pin 3L without Friction Ridges ",2,19,Tan,Solid Colors,8,0.25
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,4,0.19
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,3,0.43
+62821a,4525184,62821.dat,"Technic, Gear Differential 28 Tooth Bevel - Inner Tabs with Open Center ",85,72,Dark Bluish Gray,Solid Colors,1,2.85
+63869,6331441,63869.dat,"Technic, Axle and Pin Connector Perpendicular Triple ",86,71,Light Bluish Gray,Solid Colors,4,1.05
+64179,6016154,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",11,0,Black,Solid Colors,1,5.3
+6536,6261383,6536.dat,"Technic, Axle and Pin Connector Perpendicular ",7,1,Blue,Solid Colors,8,
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,10,0.31
+6589,4565452,6589.dat,"Technic, Gear 12 Tooth Bevel ",2,19,Tan,Solid Colors,3,0.29
+731c04,7653726,76537.dat,"Technic, Shock Absorber 6.5L with Black Piston Rod - Hard Spring, Tight Coils in Middle ",3,14,Yellow,Solid Colors,2,2.1
+92906,4610374,92906.dat,"Technic, Steering CV Joint Narrow with 2L Axle ",85,72,Dark Bluish Gray,Solid Colors,2,0.45
+92909,4610378,92909.dat,"Technic, Steering, Wheel Hub 3 Pins Round ",85,72,Dark Bluish Gray,Solid Colors,2,2.5
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+82,65.03 +a
+,,,,,,,,

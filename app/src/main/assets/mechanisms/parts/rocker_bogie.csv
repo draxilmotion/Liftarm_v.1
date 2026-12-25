@@ -1,0 +1,10 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+32348,6278125,32348.dat,"Technic, Liftarm, Modified Bent Thick 1 x 7 (4 - 4) ",11,0,Black,Solid Colors,2,2
+3673,4211807,3673.dat,"Technic, Pin without Friction Ridges ",86,71,Light Bluish Gray,Solid Colors,2,0.16
+3749,4666579,3749.dat,"Technic, Axle  1L with Pin without Friction Ridges ",2,19,Tan,Solid Colors,4,0.22
+56902c01,,56902c01.dat,Wheel 18mm D. x 8mm with Fake Bolts and Shallow Spokes with Black Tire 24mm D. x 7mm Offset Tread - Band Around Center of Tread (56902 / 61254),86,71,Light Bluish Gray,Solid Colors,4,2.05
+64179,4539880,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",86,71,Light Bluish Gray,Solid Colors,1,5.3
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+13,18.7
+,,,,,,,,

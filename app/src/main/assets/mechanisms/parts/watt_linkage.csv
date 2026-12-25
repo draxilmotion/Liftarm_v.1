@@ -1,0 +1,21 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+15100,6334505,15100.dat,"Technic, Pin with Friction Ridges and Pin Hole ",5,4,Red,Solid Colors,8,
+3167,6475314,3167.dat,"Technic, Liftarm, Modified U-Shape Thick 2 x 3 Perpendicular ",85,72,Dark Bluish Gray,Solid Colors,2,
+32013,6329889,32013.dat,"Technic, Axle and Pin Connector Angled #1 ",3,14,Yellow,Solid Colors,4,0.46
+32316,6295144,32316.dat,"Technic, Liftarm Thick 1 x 5 ",39,3,Dark Turquoise,Solid Colors,4,
+32316,4210686,32316.dat,"Technic, Liftarm Thick 1 x 5 ",85,72,Dark Bluish Gray,Solid Colors,2,1.21
+32523,4153718,32523.dat,"Technic, Liftarm Thick 1 x 3 ",5,4,Red,Solid Colors,2,0.7
+32524,4495931,32524.dat,"Technic, Liftarm Thick 1 x 7 ",85,72,Dark Bluish Gray,Solid Colors,2,1.74
+32526,4142823,32526.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 3 x 5 ",11,0,Black,Solid Colors,8,1.77
+3673,4211807,3673.dat,"Technic, Pin without Friction Ridges ",86,71,Light Bluish Gray,Solid Colors,10,0.16
+40490,4645732,40490.dat,"Technic, Liftarm Thick 1 x 9 ",11,0,Black,Solid Colors,4,2.59
+43093,4206482,43093.dat,"Technic, Axle  1L with Pin with Friction Ridges ",7,1,Blue,Solid Colors,4,
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,16,0.19
+64179,4539880,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",86,71,Light Bluish Gray,Solid Colors,2,5.3
+65249,6289797,65249.dat,"Technic, Axle  2L with Pin without Friction Ridges ",1,15,White,Solid Colors,2,
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,16,0.31
+731c08,6378472,89953p01.dat,"Technic, Shock Absorber 6.5L with Black Piston Rod - Soft Spring, Tight Coils ",86,71,Light Bluish Gray,Solid Colors,2,
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+88,53.86 +a
+,,,,,,,,

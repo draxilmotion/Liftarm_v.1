@@ -1,0 +1,12 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+15100,6282144,15100.dat,"Technic, Pin with Friction Ridges and Pin Hole ",85,72,Dark Bluish Gray,Solid Colors,1,0.4
+4265c,6271167,32123a.dat,Technic Bush 1/2 Smooth,3,14,Yellow,Solid Colors,1,0.1
+32316,4142135,32316.dat,"Technic, Liftarm Thick 1 x 5 ",11,0,Black,Solid Colors,1,1.21
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,1,0.43
+6538c,6544409,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",220,353,Coral,Solid Colors,1,
+6575,4210759,6575.dat,Technic Cam,85,72,Dark Bluish Gray,Solid Colors,2,0.7
+87083,6083620,87083.dat,"Technic, Axle  4L with Stop ",85,72,Dark Bluish Gray,Solid Colors,1,0.59
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+8,4.13 +a
+,,,,,,,,

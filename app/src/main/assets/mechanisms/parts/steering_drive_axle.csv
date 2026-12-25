@@ -1,0 +1,28 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+22961,6392886,22961.dat,"Technic, Axle and Pin Connector Hub with 1L Axle ",7,1,Blue,Solid Colors,2,
+2780,6279875,2780.dat,"Technic, Pin with Short Friction Ridges ",11,0,Black,Solid Colors,4,0.16
+32002,6013938,32002.dat,"Technic, Pin 3/4 ",2,19,Tan,Solid Colors,4,0.11
+32062,4142865,32062.dat,"Technic, Axle  2L Notched ",5,4,Red,Solid Colors,2,0.26
+32140,6271827,32140.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 2 x 4 ",5,4,Red,Solid Colors,2,1.43
+32269,6346535,32269.dat,"Technic, Gear 20 Tooth Double Bevel ",11,0,Black,Solid Colors,1,1.4
+3749,4666579,3749.dat,"Technic, Axle  1L with Pin without Friction Ridges ",2,19,Tan,Solid Colors,2,0.22
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,3,0.43
+6538c,6548959,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",39,3,Dark Turquoise,Solid Colors,1,
+6538c,6544409,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",220,353,Coral,Solid Colors,1,
+60484,6305545,60484.dat,"Technic, Liftarm, Modified T-Shape Thick 3 x 3 ",4,25,Orange,Solid Colors,1,
+62520c01,6335279,61903.dat,"Technic, Universal Joint 3L ",86,71,Light Bluish Gray,Solid Colors,2,0.54
+62821a,4525184,62821.dat,"Technic, Gear Differential 28 Tooth Bevel - Inner Tabs with Open Center ",85,72,Dark Bluish Gray,Solid Colors,1,2.85
+64179,4539880,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",86,71,Light Bluish Gray,Solid Colors,1,5.3
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,4,0.31
+6589,4565452,6589.dat,"Technic, Gear 12 Tooth Bevel ",2,19,Tan,Solid Colors,3,0.29
+6632,6364452,6632.dat,"Technic, Liftarm Thin 1 x 3 - Axle Holes ",85,72,Dark Bluish Gray,Solid Colors,4,0.45
+69778,6396479,69778.dat,"Technic, Gear 12 Tooth ",7,1,Blue,Solid Colors,1,
+87408,6278412,87408.dat,"Technic, Pin Connector Toggle Joint Smooth Double with Axle and Pin Holes ",11,0,Black,Solid Colors,2,1.54
+87761,6327430,87761.dat,"Technic, Gear Rack 1 x 7 with Axle and Pin Holes ",11,0,Black,Solid Colors,1,1.8
+99008,4666999,99008.dat,"Technic, Axle  4L with Center Stop ",2,19,Tan,Solid Colors,1,0.65
+99773,6331435,99773.dat,"Technic, Liftarm, Modified Triangle Thin 3 x 5 with Short Supports ",3,14,Yellow,Solid Colors,4,1.2
+7784,,bl_7784.dat,"Technic, Axle  4.5L with Stop ",69,28,Dark Tan,Solid Colors,2,0.7
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+49,32.46 +a
+,,,,,,,,

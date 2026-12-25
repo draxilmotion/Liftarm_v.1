@@ -1,0 +1,29 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+11214,6209519,11214.dat,"Technic, Axle  1L with Pin 2L with Friction Ridges ",5,4,Red,Solid Colors,2,0.35
+27940,6167281,27940.dat,"Technic, Axle and Pin Connector Hub with 2 Axles on Opposite Sides ",85,72,Dark Bluish Gray,Solid Colors,2,0.48
+32034,6484676,32034.dat,"Technic, Axle and Pin Connector Angled #2 - 180 degrees ",7,1,Blue,Solid Colors,2,0.68
+32054,6321747,32054.dat,"Technic, Pin 3L with Friction Ridges and Stop Bush ",86,71,Light Bluish Gray,Solid Colors,2,0.33
+32073,4211639,32073.dat,"Technic, Axle  5L ",86,71,Light Bluish Gray,Solid Colors,1,0.66
+32140,6271828,32140.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 2 x 4 ",3,14,Yellow,Solid Colors,4,1.43
+32270,4177431,32270.dat,"Technic, Gear 12 Tooth Double Bevel ",11,0,Black,Solid Colors,1,0.58
+32316,4142135,32316.dat,"Technic, Liftarm Thick 1 x 5 ",11,0,Black,Solid Colors,2,1.21
+32524,4495933,32524.dat,"Technic, Liftarm Thick 1 x 7 ",5,4,Red,Solid Colors,2,1.74
+32524,6339024,32524.dat,"Technic, Liftarm Thick 1 x 7 ",4,25,Orange,Solid Colors,2,
+32556,6321305,32556b.dat,"Technic, Pin 3L without Friction Ridges ",2,19,Tan,Solid Colors,6,0.25
+42003,6273715,42003.dat,"Technic, Axle and Pin Connector Perpendicular 3L with 2 Pin Holes ",85,72,Dark Bluish Gray,Solid Colors,2,0.77
+43093,4206482,43093.dat,"Technic, Axle  1L with Pin with Friction Ridges ",7,1,Blue,Solid Colors,4,
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,4,0.19
+4519,6130007,4519.dat,"Technic, Axle  3L ",3,14,Yellow,Solid Colors,4,0.43
+62520c01,6335279,61903.dat,"Technic, Universal Joint 3L ",86,71,Light Bluish Gray,Solid Colors,2,0.54
+63869,6331441,63869.dat,"Technic, Axle and Pin Connector Perpendicular Triple ",86,71,Light Bluish Gray,Solid Colors,4,1.05
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,4,0.31
+6589,4565452,6589.dat,"Technic, Gear 12 Tooth Bevel ",2,19,Tan,Solid Colors,1,0.29
+71708,6478283,71708.dat,"Technic, Liftarm, Modified L-Shape Quarter Ellipse Thick 2 x 3 ",36,10,Bright Green,Solid Colors,4,
+87408,6278412,87408.dat,"Technic, Pin Connector Toggle Joint Smooth Double with Axle and Pin Holes ",11,0,Black,Solid Colors,1,1.54
+731c08,6378472,89953p01.dat,"Technic, Shock Absorber 6.5L with Black Piston Rod - Soft Spring, Tight Coils ",86,71,Light Bluish Gray,Solid Colors,2,
+99008,4666999,99008.dat,"Technic, Axle  4L with Center Stop ",2,19,Tan,Solid Colors,1,0.65
+7784,,bl_7784.dat,"Technic, Axle  4.5L with Stop ",69,28,Dark Tan,Solid Colors,2,0.7
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+61,32.46 +a
+,,,,,,,,

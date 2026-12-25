@@ -1,0 +1,40 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+15100,6282151,15100.dat,"Technic, Pin with Friction Ridges and Pin Hole ",3,14,Yellow,Solid Colors,4,
+23948,6130012,23948.dat,"Technic, Axle 11L ",3,14,Yellow,Solid Colors,1,1.65
+2736,6443149,2736.dat,"Technic, Axle  1L with Tow Ball ",86,71,Light Bluish Gray,Solid Colors,1,
+2739a,6516870,2739a.dat,"Technic, Link 1 x 6 without Stoppers ",4,25,Orange,Solid Colors,2,
+27940,6167281,27940.dat,"Technic, Axle and Pin Connector Hub with 2 Axles on Opposite Sides ",85,72,Dark Bluish Gray,Solid Colors,1,0.48
+32054,6321747,32054.dat,"Technic, Pin 3L with Friction Ridges and Stop Bush ",86,71,Light Bluish Gray,Solid Colors,2,0.33
+32062,4142865,32062.dat,"Technic, Axle  2L Notched ",5,4,Red,Solid Colors,8,0.26
+4265c,6271167,32123a.dat,Technic Bush 1/2 Smooth,3,14,Yellow,Solid Colors,4,0.1
+32140,6271827,32140.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 2 x 4 ",5,4,Red,Solid Colors,2,1.43
+32184,4144017,32184.dat,"Technic, Axle and Pin Connector Perpendicular 3L with Center Pin Hole ",39,3,Dark Turquoise,Solid Colors,2,
+32184,4124027,32184.dat,"Technic, Axle and Pin Connector Perpendicular 3L with Center Pin Hole ",6,2,Green,Solid Colors,2,0.64
+32209,4508553,32209.dat,"Technic, Axle  5.5L with Stop ",85,72,Dark Bluish Gray,Solid Colors,2,0.83
+32449,6327561,32449.dat,"Technic, Liftarm Thin 1 x 4 - Axle Holes ",85,72,Dark Bluish Gray,Solid Colors,8,0.55
+32525,6029578,32525.dat,"Technic, Liftarm Thick 1 x 11 ",11,0,Black,Solid Colors,2,2.8
+32526,4142823,32526.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 3 x 5 ",11,0,Black,Solid Colors,4,1.77
+3713,6271820,3713.dat,Technic Bush,5,4,Red,Solid Colors,2,0.14
+43093,4206482,43093.dat,"Technic, Axle  1L with Pin with Friction Ridges ",7,1,Blue,Solid Colors,2,
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,16,0.19
+4519,6130007,4519.dat,"Technic, Axle  3L ",3,14,Yellow,Solid Colors,2,0.43
+6538c,6548959,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",39,3,Dark Turquoise,Solid Colors,2,
+6538c,4516546,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",85,72,Dark Bluish Gray,Solid Colors,1,0.4
+5996,6506200,5996.dat,"Technic, Link 1 x 8 ",11,0,Black,Solid Colors,1,
+60483,6265089,60483.dat,"Technic, Liftarm Thick 1 x 2 - Axle Hole ",86,71,Light Bluish Gray,Solid Colors,1,0.46
+62821a,4525184,62821.dat,"Technic, Gear Differential 28 Tooth Bevel - Inner Tabs with Open Center ",85,72,Dark Bluish Gray,Solid Colors,1,2.85
+63869,6362991,63869.dat,"Technic, Axle and Pin Connector Perpendicular Triple ",11,0,Black,Solid Colors,4,1.05
+64179,4539880,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",86,71,Light Bluish Gray,Solid Colors,1,5.3
+64179,6016154,64179.dat,"Technic, Liftarm, Modified Frame Thick 5 x 7 Open Center ",11,0,Black,Solid Colors,1,5.3
+6536,6261374,6536.dat,"Technic, Axle and Pin Connector Perpendicular ",85,72,Dark Bluish Gray,Solid Colors,1,0.39
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,4,0.31
+6589,4565452,6589.dat,"Technic, Gear 12 Tooth Bevel ",2,19,Tan,Solid Colors,3,0.29
+6610,,6610.dat,"Technic, Link 1 x 4 ",86,71,Light Bluish Gray,Solid Colors,2,0.44
+6628b,662826,6628b.dat,"Technic, Pin with Friction Ridges and Tow Ball with Squared Pin Hole ",11,0,Black,Solid Colors,9,
+69819,6349281,69819.dat,"Technic, Axle and Pin Connector Perpendicular Double Split, Reinforced Sides ",11,0,Black,Solid Colors,2,
+87083,6083620,87083.dat,"Technic, Axle  4L with Stop ",85,72,Dark Bluish Gray,Solid Colors,4,0.59
+731c08,6378472,89953p01.dat,"Technic, Shock Absorber 6.5L with Black Piston Rod - Soft Spring, Tight Coils ",86,71,Light Bluish Gray,Solid Colors,2,
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+106,56.58 +a
+,,,,,,,,

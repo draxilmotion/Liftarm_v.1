@@ -1,0 +1,15 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+2850a,4109610,2850a.dat,Technic Engine Cylinder with Partial Hollow Studs on Top and Side Slots,12,47,Trans-Clear,Transparent Colors,4,2.81
+2851,4112203,2851.dat,Technic Engine Piston Round,3,14,Yellow,Solid Colors,4,0.4
+2852,6000018,2852.dat,Technic Engine Connecting Rod,86,71,Light Bluish Gray,Solid Colors,4,0.29
+2853,4119474,2853b.dat,Technic Engine Crankshaft,3,14,Yellow,Solid Colors,2,0.37
+2854,6355727,2854.dat,Technic Engine Crankshaft Center,2,19,Tan,Solid Colors,1,0.36
+32062,4142865,32062.dat,"Technic, Axle  2L Notched ",5,4,Red,Solid Colors,2,0.26
+32184,6276984,32184.dat,"Technic, Axle and Pin Connector Perpendicular 3L with Center Pin Hole ",85,72,Dark Bluish Gray,Solid Colors,2,0.64
+4459,,4459.dat,"Technic, Pin with Long Friction Ridges ",11,0,Black,Solid Colors,12,0.19
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,4,0.43
+6536,6261374,6536.dat,"Technic, Axle and Pin Connector Perpendicular ",85,72,Dark Bluish Gray,Solid Colors,8,0.39
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+43,24.02
+,,,,,,,,

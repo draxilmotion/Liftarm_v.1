@@ -1,0 +1,20 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+10928,6012451,10928.dat,"Technic, Gear 8 Tooth with Dual Face ",85,72,Dark Bluish Gray,Solid Colors,1,0.22
+18651,6089119,18651.dat,"Technic, Axle  2L with Pin with Friction Ridges ",11,0,Black,Solid Colors,1,0.32
+18654,6121485,18654.dat,"Technic, Liftarm Thick 1 x 1 (Spacer) ",11,0,Black,Solid Colors,1,0.17
+3024,302426,3024.dat,Plate 1 x 1,11,0,Black,Solid Colors,6,0.2
+32002,6013938,32002.dat,"Technic, Pin 3/4 ",2,19,Tan,Solid Colors,1,0.11
+32062,4109810,32062.dat,"Technic, Axle  2L Notched ",11,0,Black,Solid Colors,5,0.26
+4265c,6271165,32123a.dat,Technic Bush 1/2 Smooth,86,71,Light Bluish Gray,Solid Colors,4,0.1
+43093,4206482,43093.dat,"Technic, Axle  1L with Pin with Friction Ridges ",7,1,Blue,Solid Colors,1,
+44294,4211805,44294.dat,"Technic, Axle  7L ",86,71,Light Bluish Gray,Solid Colors,1,1.05
+4519,4211815,4519.dat,"Technic, Axle  3L ",86,71,Light Bluish Gray,Solid Colors,2,0.43
+6538c,4513174,59443.dat,"Technic, Axle Connector 2L (Smooth with x Hole + Orientation) ",5,4,Red,Solid Colors,2,0.4
+4073,614126,6141.dat,"Plate, Round 1 x 1 ",11,0,Black,Solid Colors,1,0.12
+6536,6261373,6536.dat,"Technic, Axle and Pin Connector Perpendicular ",5,4,Red,Solid Colors,10,0.39
+6587,6031821,6587.dat,"Technic, Axle  3L with Stud ",69,28,Dark Tan,Solid Colors,1,0.48
+6632,6364451,6632.dat,"Technic, Liftarm Thin 1 x 3 - Axle Holes ",5,4,Red,Solid Colors,2,0.45
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+39,11.83 +a
+,,,,,,,,

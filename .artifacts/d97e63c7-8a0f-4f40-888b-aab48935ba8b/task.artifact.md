@@ -1,0 +1,3 @@
+- [x] Stabilize NavHost in `SetSearchScreen.kt`
+- [x] Refactor Splash screen navigation logic
+- [x] Verify fix by running the application

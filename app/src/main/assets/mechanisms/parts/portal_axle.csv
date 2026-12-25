@@ -1,0 +1,11 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+10928,6012451,10928.dat,"Technic, Gear 8 Tooth with Dual Face ",85,72,Dark Bluish Gray,Solid Colors,1,0.22
+24316,6135494,24316.dat,"Technic, Axle  3L with Stop ",88,70,Reddish Brown,Solid Colors,1,0.45
+3648,6133119,3648b.dat,"Technic, Gear 24 Tooth with 1 Axle Hole ",85,72,Dark Bluish Gray,Solid Colors,1,1.231
+87083,6083620,87083.dat,"Technic, Axle  4L with Stop ",85,72,Dark Bluish Gray,Solid Colors,1,0.59
+92908,6342037,92908.dat,"Technic, Steering Portal Axle, Housing ",86,71,Light Bluish Gray,Solid Colors,1,5.5
+92909,4610378,92909.dat,"Technic, Steering, Wheel Hub 3 Pins Round ",85,72,Dark Bluish Gray,Solid Colors,1,2.5
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+6,10.491
+,,,,,,,,

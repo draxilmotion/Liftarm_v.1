@@ -1,0 +1,4 @@
+- [x] Stabilize NavHost in `SetSearchScreen.kt`
+- [x] Refactor padding application to occur inside destinations
+- [x] Simplify Splash screen navigation logic
+- [x] Verify fix by building and checking navigation flow

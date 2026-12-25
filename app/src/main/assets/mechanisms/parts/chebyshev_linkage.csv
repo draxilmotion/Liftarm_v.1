@@ -1,0 +1,9 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+32316,4142132,32316.dat,"Technic, Liftarm Thick 1 x 5 ",5,4,Red,Solid Colors,1,1.21
+32525,4562805,32525.dat,"Technic, Liftarm Thick 1 x 11 ",5,4,Red,Solid Colors,1,2.8
+3673,4211807,3673.dat,"Technic, Pin without Friction Ridges ",86,71,Light Bluish Gray,Solid Colors,5,0.16
+40490,,40490.dat,"Technic, Liftarm Thick 1 x 9 ",36,10,Bright Green,Solid Colors,2,2.59
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+9,9.99
+,,,,,,,,

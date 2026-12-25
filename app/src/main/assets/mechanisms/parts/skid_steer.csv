@@ -1,0 +1,31 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+10928,6012451,10928.dat,"Technic, Gear 8 Tooth with Dual Face ",85,72,Dark Bluish Gray,Solid Colors,2,0.22
+11214,6209519,11214.dat,"Technic, Axle  1L with Pin 2L with Friction Ridges ",5,4,Red,Solid Colors,1,0.35
+11478,6328063,11478.dat,"Technic, Liftarm Thin 1 x 5 - Axle Holes ",11,0,Black,Solid Colors,4,
+15462,6159763,15462.dat,"Technic, Axle  5L with Stop ",88,70,Reddish Brown,Solid Colors,1,0.73
+2477,6408182,2477.dat,"Technic, Liftarm, Modified Perpendicular Holes Bent Thick L-Shape 3 x 5 ",11,0,Black,Solid Colors,1,
+2780,6279875,2780.dat,"Technic, Pin with Short Friction Ridges ",11,0,Black,Solid Colors,1,0.16
+27940,6167281,27940.dat,"Technic, Axle and Pin Connector Hub with 2 Axles on Opposite Sides ",85,72,Dark Bluish Gray,Solid Colors,2,0.48
+32013,6296856,32013.dat,"Technic, Axle and Pin Connector Angled #1 ",85,72,Dark Bluish Gray,Solid Colors,1,0.46
+32014,6268924,32014.dat,"Technic, Axle and Pin Connector Angled #6 - 90 degrees ",86,71,Light Bluish Gray,Solid Colors,1,0.66
+32017,4503416,32017.dat,"Technic, Liftarm Thin 1 x 5 ",86,71,Light Bluish Gray,Solid Colors,2,0.58
+32062,4142865,32062.dat,"Technic, Axle  2L Notched ",5,4,Red,Solid Colors,3,0.26
+32140,6271832,32140.dat,"Technic, Liftarm, Modified Bent Thick L-Shape 2 x 4 ",4,25,Orange,Solid Colors,2,1.43
+32184,6390382,32184.dat,"Technic, Axle and Pin Connector Perpendicular 3L with Center Pin Hole ",4,25,Orange,Solid Colors,1,0.64
+32271,6276836,32271.dat,"Technic, Liftarm, Modified Bent Thick 1 x 9 (7 - 3) ",86,71,Light Bluish Gray,Solid Colors,1,2.63
+32316,6143014,32316.dat,"Technic, Liftarm Thick 1 x 5 ",4,25,Orange,Solid Colors,2,1.21
+32523,4142822,32523.dat,"Technic, Liftarm Thick 1 x 3 ",11,0,Black,Solid Colors,2,0.7
+32905,6185471,32905.dat,"Technic, Gear Worm Screw, Long, Axle Opening Type II ",86,71,Light Bluish Gray,Solid Colors,1,0.59
+41677,6390384,41677.dat,"Technic, Liftarm Thin 1 x 2 - Axle Holes ",4,25,Orange,Solid Colors,2,
+4519,6130007,4519.dat,"Technic, Axle  3L ",3,14,Yellow,Solid Colors,4,0.43
+50335,6488007,50335.dat,"Vehicle, Digger Bucket 7 Teeth 3 x 6, Rise Inside with Locking 2 Finger Hinge ",4,25,Orange,Solid Colors,1,
+53923,6265704,53923.dat,Hinge Cylinder 1 x 2 Locking with 1 Finger and Axle Hole on Ends without Slots,86,71,Light Bluish Gray,Solid Colors,1,
+55981,6109684,55981.dat,"Wheel 18mm D. x 14mm with Pin Hole, Fake Bolts and Shallow Spokes ",86,71,Light Bluish Gray,Solid Colors,4,1.82
+6558,,6558.dat,"Technic, Pin 3L with Friction Ridges ",2,19,Tan,Solid Colors,4,0.37
+6558,6299413,6558.dat,"Technic, Pin 3L with Friction Ridges ",7,1,Blue,Solid Colors,3,0.31
+87083,6083620,87083.dat,"Technic, Axle  4L with Stop ",85,72,Dark Bluish Gray,Solid Colors,1,0.59
+89201,6132299,89201.dat,"Tire 24 x 14 Shallow Tread, Band Around Center of Tread ",11,0,Black,Solid Colors,4,2.55
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+52,38.44 +a
+,,,,,,,,
